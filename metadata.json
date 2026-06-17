@@ -1,0 +1,6 @@
+{
+  "name": "Amazing Home Furniture",
+  "description": "Premium Furniture Store in Jharsuguda, Odisha. Shop high-quality beds, modern sofa sets, dining tables, wooden cabinets, TV units, and custom modular solutions with easy EMI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
